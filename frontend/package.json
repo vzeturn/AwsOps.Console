@@ -7,7 +7,7 @@
     "dev": "vite",
     "build": "tsgo --noEmit && vite build",
     "typecheck": "tsgo --noEmit",
-    "lint": "cd .. && eslint frontend",
+    "lint": "cd .. && oxlint -c .oxlintrc.json frontend",
     "preview": "vite preview",
     "test": "vitest run",
     "test:e2e": "playwright test"

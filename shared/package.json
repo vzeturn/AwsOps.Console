@@ -8,7 +8,7 @@
   "scripts": {
     "build": "tsc -p tsconfig.json",
     "typecheck": "tsgo --noEmit",
-    "lint": "cd .. && eslint shared",
+    "lint": "cd .. && oxlint -c .oxlintrc.json shared",
     "test": "vitest run"
   },
   "devDependencies": {

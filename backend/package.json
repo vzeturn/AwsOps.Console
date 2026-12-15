@@ -6,7 +6,7 @@
   "scripts": {
     "build": "tsc -p tsconfig.json",
     "typecheck": "tsgo --noEmit",
-    "lint": "cd .. && eslint backend",
+    "lint": "cd .. && oxlint -c .oxlintrc.json backend",
     "test": "vitest run",
     "bundle": "node esbuild.config.mjs"
   },

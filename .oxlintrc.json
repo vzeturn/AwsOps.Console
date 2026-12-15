@@ -1,0 +1,91 @@
+{
+  "$schema": "./node_modules/oxlint/configuration_schema.json",
+  "plugins": [
+    "typescript",
+    "react",
+    "jsx-a11y",
+    "node"
+  ],
+  "categories": {
+    "correctness": "error"
+  },
+  "env": {
+    "browser": false,
+    "node": true,
+    "es2022": true
+  },
+  "ignorePatterns": [
+    "**/dist/**",
+    "**/node_modules/**",
+    "**/coverage/**",
+    ".claude/**",
+    "infra/build/**",
+    "infra/out.yaml"
+  ],
+  "rules": {
+    "no-console": "off",
+    "no-new-func": "error",
+    "no-unused-vars": [
+      "warn",
+      {
+        "argsIgnorePattern": "^_",
+        "varsIgnorePattern": "^_",
+        "ignoreRestSiblings": true
+      }
+    ],
+    "typescript/no-explicit-any": "warn",
+    "react-hooks/rules-of-hooks": "error",
+    "react-hooks/exhaustive-deps": "warn",
+    "jsx-a11y/prefer-tag-over-role": "off",
+    "jsx-a11y/no-static-element-interactions": "off",
+    "react/set-state-in-effect": "off",
+    "react/purity": "off",
+    "react/use-memo": "off"
+  },
+  "overrides": [
+    {
+      "files": [
+        "backend/**/*.ts",
+        "shared/**/*.ts"
+      ],
+      "rules": {
+        "no-console": "error"
+      }
+    },
+    {
+      "files": [
+        "backend/src/shared-kernel/logger.ts"
+      ],
+      "rules": {
+        "no-console": "off"
+      }
+    },
+    {
+      "files": [
+        "frontend/scripts/generate-config.test.mjs"
+      ],
+      "rules": {
+        "no-new-func": "off"
+      }
+    },
+    {
+      "files": [
+        "frontend/src/**/*.{ts,tsx}",
+        "frontend/public/**/*.js"
+      ],
+      "env": {
+        "browser": true
+      }
+    },
+    {
+      "files": [
+        "**/*.test.{ts,tsx}",
+        "**/*.property*.test.{ts,tsx}",
+        "**/__tests__/**/*.{ts,tsx}"
+      ],
+      "rules": {
+        "typescript/no-explicit-any": "off"
+      }
+    }
+  ]
+}
