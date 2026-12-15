@@ -5,8 +5,8 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "tsc --noEmit && vite build",
-    "typecheck": "tsc --noEmit",
+    "build": "tsgo --noEmit && vite build",
+    "typecheck": "tsgo --noEmit",
     "lint": "cd .. && eslint frontend",
     "preview": "vite preview",
     "test": "vitest run",

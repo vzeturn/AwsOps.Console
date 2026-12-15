@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "build": "tsc -p tsconfig.json",
-    "typecheck": "tsc --noEmit",
+    "typecheck": "tsgo --noEmit",
     "lint": "cd .. && eslint backend",
     "test": "vitest run",
     "bundle": "node esbuild.config.mjs"
